@@ -18,7 +18,7 @@ export default function Footer() {
           github.com/DevLift-Corp
         </a>
         <a
-          href="https://devlift-sentinal.vercel.app/"
+          href="https://devlift-sentinal-psi.vercel.app/"
           className="footer__link"
           target="_blank"
           rel="noopener noreferrer"

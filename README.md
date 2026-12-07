@@ -4,7 +4,7 @@
 
 The official landing page for **DevLift**, a digital studio building websites, APIs, and mobile experiences. The site presents DevLift's services, team, projects, testimonials, and contact flow with a dark, metallic-gold and purple visual identity.
 
-**Live site:** https://devlift-sentinal.vercel.app/
+**Live site:** https://devlift-sentinal-psi.vercel.app/
 
 ---
 
@@ -89,13 +89,13 @@ Project cards in `src/components/ProjectsSection.jsx` are driven by `src/data/pr
    ```
 
 4. Once approved and merged to `main`, Vercel automatically builds and deploys the update to
-   **https://devlift-sentinal.vercel.app/**.
+   **https://devlift-sentinal-psi.vercel.app/**.
 
 ## Deployment
 
 Deployment is handled by Vercel's Git integration. Any merge to `main` on
 `DevLift-Corp/devlift-sentinal` triggers a production build and release to
-https://devlift-sentinal.vercel.app/. Pull Requests receive preview deployments.
+https://devlift-sentinal-psi.vercel.app/. Pull Requests receive preview deployments.
 
 ## Contact
 

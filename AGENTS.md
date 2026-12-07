@@ -18,7 +18,7 @@ Rules for coding agents working in this repository. Follow them exactly.
 - Visual Theme: Dark background surfaces with metallic gold (`#D4AF37` / `#F5C451`) and purple (`#8B5CF6` / `#A855F7`) accents matching the DevLift emblem.
 - GitHub Organization: https://github.com/DevLift-Corp
 - Contact Email: contactdevlift@gmail.com
-- Live Production URL: https://devlift-sentinal.vercel.app/
+- Live Production URL: https://devlift-sentinal-psi.vercel.app/
 
 ## Git & PR Workflow
 

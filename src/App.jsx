@@ -3,6 +3,7 @@ import Hero from './components/Hero';
 import HelpSection from './components/HelpSection';
 import PresenceSection from './components/PresenceSection';
 import OfferSection from './components/OfferSection';
+import ProjectsSection from './components/ProjectsSection';
 import QuestionsSection from './components/QuestionsSection';
 import ContactSection from './components/ContactSection';
 import TestimonialsSection from './components/TestimonialsSection';
@@ -17,6 +18,7 @@ function App() {
       <HelpSection />
       <PresenceSection />
       <OfferSection />
+      <ProjectsSection />
       <QuestionsSection />
       <ContactSection />
       <TestimonialsSection />

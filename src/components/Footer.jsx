@@ -2,8 +2,30 @@ export default function Footer() {
   return (
     <footer className="footer" id="footer">
       <p className="footer__text">
-        &copy; {new Date().getFullYear()} DevLift. All rights reserved. Elevate. Build. Scale.
+        &copy; 2026 DevLift. All rights reserved.
       </p>
+      <p className="footer__tagline">ELEVATE. BUILD. SCALE.</p>
+      <div className="footer__links">
+        <a href="mailto:contactdevlift@gmail.com" className="footer__link">
+          contactdevlift@gmail.com
+        </a>
+        <a
+          href="https://github.com/DevLift-Corp"
+          className="footer__link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          github.com/DevLift-Corp
+        </a>
+        <a
+          href="https://devlift-sentinal.vercel.app/"
+          className="footer__link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Live Site
+        </a>
+      </div>
     </footer>
   );
 }

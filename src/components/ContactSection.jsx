@@ -10,6 +10,7 @@ export default function ContactSection() {
     email: '',
     message: '',
   });
+  const [copied, setCopied] = useState(false);
 
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -17,9 +18,22 @@ export default function ContactSection() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // Form submission logic would go here
-    alert('Thank you for your message! We\'ll get back to you soon.');
+    const subject = encodeURIComponent(`DevLift enquiry from ${formData.name}`);
+    const body = encodeURIComponent(
+      `${formData.message}\n\n— ${formData.name}\n${formData.email}`
+    );
+    window.location.href = `mailto:contactdevlift@gmail.com?subject=${subject}&body=${body}`;
     setFormData({ name: '', email: '', message: '' });
+  };
+
+  const handleCopyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText('contactdevlift@gmail.com');
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 2000);
+    } catch {
+      setCopied(false);
+    }
   };
 
   return (
@@ -31,6 +45,26 @@ export default function ContactSection() {
           className={`contact-section__left animate-left ${leftVisible ? 'visible' : ''}`}
         >
           <h2 className="contact-section__heading">Contact Us</h2>
+
+          <p className="contact-section__tagline">ELEVATE. BUILD. SCALE.</p>
+
+          <ul className="contact-section__links">
+            <li>
+              <a href="mailto:contactdevlift@gmail.com" className="contact-section__link">
+                contactdevlift@gmail.com
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/DevLift-Corp"
+                className="contact-section__link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                github.com/DevLift-Corp
+              </a>
+            </li>
+          </ul>
         </div>
 
         {/* Right: Contact Form */}
@@ -88,6 +122,16 @@ export default function ContactSection() {
             <button type="submit" className="contact-form__submit" id="contact-submit">
               Submit
             </button>
+
+            <p className="contact-form__note">
+              Prefer email?{' '}
+              <a className="contact-form__email" href="mailto:contactdevlift@gmail.com">
+                contactdevlift@gmail.com
+              </a>
+              <button type="button" className="contact-form__copy" onClick={handleCopyEmail}>
+                {copied ? 'Copied!' : 'Copy'}
+              </button>
+            </p>
           </form>
         </div>
       </div>

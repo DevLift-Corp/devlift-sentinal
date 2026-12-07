@@ -38,7 +38,7 @@ export default function Hero() {
                 /
               </span>
               <a
-                href="https://devlift-sentinal.vercel.app/"
+                href="https://devlift-sentinal-psi.vercel.app/"
                 className="hero__link"
                 target="_blank"
                 rel="noopener noreferrer"

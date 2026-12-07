@@ -22,9 +22,30 @@ export default function Hero() {
             <p className="hero__subtitle">
               Our new digital marketing packages are here
             </p>
-            <button className="hero__cta" id="hero-learn-more">
+            <a className="hero__cta" id="hero-learn-more" href="#services">
               Learn More
-            </button>
+            </a>
+            <div className="hero__links">
+              <a
+                href="https://github.com/DevLift-Corp"
+                className="hero__link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+              <span className="hero__link-sep" aria-hidden="true">
+                /
+              </span>
+              <a
+                href="https://devlift-sentinal.vercel.app/"
+                className="hero__link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Live Site
+              </a>
+            </div>
           </div>
         </div>
 

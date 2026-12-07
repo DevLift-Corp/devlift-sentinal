@@ -34,11 +34,7 @@ export default function Navbar() {
       <div className="navbar__container">
         {/* Logo */}
         <a href="#hero" className="navbar__logo" onClick={(e) => handleLinkClick(e, 'hero')}>
-          <DevLiftLogo size={42} />
-          <div className="navbar__logo-text">
-            <span className="navbar__logo-name">DevLift</span>
-            <span className="navbar__logo-tagline">Elevate. Build. Scale</span>
-          </div>
+          <DevLiftLogo size={42} showTagline />
         </a>
 
         {/* Desktop Navigation Links */}
@@ -48,6 +44,9 @@ export default function Navbar() {
           </a>
           <a href="#services" className="navbar__link" onClick={(e) => handleLinkClick(e, 'services')}>
             Service
+          </a>
+          <a href="#projects" className="navbar__link" onClick={(e) => handleLinkClick(e, 'projects')}>
+            Projects
           </a>
           <a href="#contact" className="navbar__link" onClick={(e) => handleLinkClick(e, 'contact')}>
             Contact Us
@@ -77,6 +76,9 @@ export default function Navbar() {
         </a>
         <a href="#services" className="navbar__mobile-link" onClick={(e) => handleLinkClick(e, 'services')}>
           Service
+        </a>
+        <a href="#projects" className="navbar__mobile-link" onClick={(e) => handleLinkClick(e, 'projects')}>
+          Projects
         </a>
         <a href="#contact" className="navbar__mobile-link" onClick={(e) => handleLinkClick(e, 'contact')}>
           Contact Us

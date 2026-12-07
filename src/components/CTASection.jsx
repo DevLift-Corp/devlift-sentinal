@@ -19,9 +19,33 @@ export default function CTASection() {
             <br />
             digital world
           </h2>
-          <button className="cta-section__button" id="cta-work-with-us">
+          <a className="cta-section__button" id="cta-work-with-us" href="#contact">
             Work With Us
-          </button>
+          </a>
+
+          <p className="cta-section__tagline">ELEVATE. BUILD. SCALE.</p>
+
+          <div className="cta-section__links">
+            <a href="mailto:contactdevlift@gmail.com" className="cta-section__link">
+              contactdevlift@gmail.com
+            </a>
+            <a
+              href="https://github.com/DevLift-Corp"
+              className="cta-section__link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+            <a
+              href="https://devlift-sentinal.vercel.app/"
+              className="cta-section__link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Live Site
+            </a>
+          </div>
         </div>
 
         {/* Right: Laptop image */}

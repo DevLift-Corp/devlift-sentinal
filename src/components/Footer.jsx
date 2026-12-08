@@ -1,6 +1,11 @@
+import DevLiftLogo from './DevLiftLogo';
+
 export default function Footer() {
   return (
     <footer className="footer" id="footer">
+      <div className="footer__brand">
+        <DevLiftLogo size={52} className="devlift-logo--lg" />
+      </div>
       <p className="footer__text">
         &copy; 2026 DevLift. All rights reserved.
       </p>

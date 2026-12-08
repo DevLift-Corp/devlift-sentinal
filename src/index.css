@@ -350,14 +350,18 @@ ul {
 }
 
 .devlift-logo__dev {
-  color: var(--color-text-primary);
+  color: #f8fafc;
 }
 
 .devlift-logo__lift {
-  background: linear-gradient(135deg, #f5c451, #b8860b);
+  background: linear-gradient(150deg, #f5c84c 0%, #d4af37 55%, #b8860b 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+
+.devlift-logo__ft {
+  color: #f8fafc;
 }
 
 .devlift-logo__tagline {
@@ -367,6 +371,23 @@ ul {
   color: var(--color-gold);
   text-transform: uppercase;
   margin-top: 3px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.devlift-logo--lg {
+  gap: 14px;
+}
+
+.devlift-logo--lg .devlift-logo__name {
+  font-size: 20px;
+  letter-spacing: 6px;
+}
+
+.devlift-logo--lg .devlift-logo__tagline {
+  font-size: 9px;
+  letter-spacing: 3px;
+  margin-top: 4px;
 }
 
 .navbar__links {
@@ -1588,6 +1609,12 @@ ul {
   background: var(--color-bg-primary);
   border-top: 1px solid rgba(255, 255, 255, 0.05);
   text-align: center;
+}
+
+.footer__brand {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 18px;
 }
 
 .footer__text {

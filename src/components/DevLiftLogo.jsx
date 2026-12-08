@@ -4,147 +4,96 @@ export default function DevLiftLogo({
   className = '',
   size = 48,
   showWordmark = true,
+  showText,
   showTagline = false,
 }) {
+  const showName = showText === undefined ? showWordmark : showText;
   const uid = useId().replace(/[:]/g, '');
   const goldId = `devlift-gold-${uid}`;
-  const goldEdgeId = `devlift-gold-edge-${uid}`;
   const purpleId = `devlift-purple-${uid}`;
   const shadowId = `devlift-shadow-${uid}`;
-  const clipId = `devlift-clip-${uid}`;
 
   return (
     <span className={`devlift-logo ${className}`.trim()}>
       <svg
         width={size}
         height={size}
-        viewBox="0 0 64 64"
+        viewBox="0 0 100 100"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         className="devlift-logo__mark"
-        role={showWordmark ? undefined : 'img'}
-        aria-label={showWordmark ? undefined : 'DevLift'}
-        aria-hidden={showWordmark ? 'true' : undefined}
+        role={showName ? undefined : 'img'}
+        aria-label={showName ? undefined : 'DevLift'}
+        aria-hidden={showName ? 'true' : undefined}
         focusable="false"
       >
         <defs>
           <linearGradient
             id={goldId}
-            x1="12"
-            y1="8"
-            x2="52"
-            y2="56"
+            x1="18"
+            y1="14"
+            x2="88"
+            y2="86"
             gradientUnits="userSpaceOnUse"
           >
-            <stop offset="0%" stopColor="#F7D774" />
-            <stop offset="24%" stopColor="#F5C84C" />
-            <stop offset="56%" stopColor="#D4AF37" />
-            <stop offset="82%" stopColor="#B8860B" />
+            <stop offset="0%" stopColor="#F7D060" />
+            <stop offset="30%" stopColor="#E5B84B" />
+            <stop offset="60%" stopColor="#D4AF37" />
+            <stop offset="85%" stopColor="#B8860B" />
             <stop offset="100%" stopColor="#9A6B16" />
           </linearGradient>
 
           <linearGradient
-            id={goldEdgeId}
-            x1="14"
-            y1="10"
-            x2="40"
-            y2="54"
-            gradientUnits="userSpaceOnUse"
-          >
-            <stop offset="0%" stopColor="#FFF6D6" />
-            <stop offset="45%" stopColor="#F5C84C" stopOpacity="0.35" />
-            <stop offset="100%" stopColor="#9A6B16" stopOpacity="0" />
-          </linearGradient>
-
-          <linearGradient
             id={purpleId}
-            x1="20"
-            y1="50"
-            x2="48"
-            y2="18"
+            x1="23"
+            y1="82"
+            x2="51"
+            y2="51"
             gradientUnits="userSpaceOnUse"
           >
             <stop offset="0%" stopColor="#C084FC" />
-            <stop offset="30%" stopColor="#A855F7" />
-            <stop offset="70%" stopColor="#7C3AED" />
-            <stop offset="100%" stopColor="#5B21B6" />
+            <stop offset="22%" stopColor="#A855F7" />
+            <stop offset="65%" stopColor="#7C3AED" />
+            <stop offset="100%" stopColor="#6D28D9" />
           </linearGradient>
 
           <filter
             id={shadowId}
-            x="-25%"
-            y="-25%"
-            width="150%"
-            height="150%"
+            x="-20%"
+            y="-20%"
+            width="140%"
+            height="140%"
             colorInterpolationFilters="sRGB"
           >
             <feDropShadow
               dx="0"
-              dy="1.4"
-              stdDeviation="1.4"
+              dy="1.2"
+              stdDeviation="1.2"
               floodColor="#000000"
-              floodOpacity="0.55"
+              floodOpacity="0.5"
             />
           </filter>
-
-          <clipPath id={clipId}>
-            <path d="M13 12 L40 8.5 C52.5 8 59.5 16.5 59.5 32 C59.5 47.5 52.5 56 40 56 L13 56 Z" />
-          </clipPath>
         </defs>
 
         <g filter={`url(#${shadowId})`}>
-          {/* Bold geometric gold "D" with angled top bar */}
+          {/* 1. Main outer gold "D" arc: beveled top bar, thick right bowl, bottom arm */}
           <path
-            d="M13 12 L40 8.5 C52.5 8 59.5 16.5 59.5 32 C59.5 47.5 52.5 56 40 56 L13 56 Z M22 20.5 L38.5 18 C45.5 17.5 49 22.5 49 32 C49 41.5 45.5 46.5 38.5 46.5 L22 46.5 Z"
+            d="M16 18 L58 18 C78 18 90 32 90 50 C90 68 78 82 58 82 L40 82 L49 71 L54 71 C64 71 71 62 71 50 C71 38 64 29 54 29 L27 29 Z"
             fill={`url(#${goldId})`}
-            fillRule="evenodd"
-            clipRule="evenodd"
+            stroke="#FBE9A8"
+            strokeOpacity="0.22"
+            strokeWidth="0.6"
           />
 
-          {/* Metallic top-bar sheen */}
-          <path
-            d="M14.4 13.1 L39.6 9.7"
-            stroke={`url(#${goldEdgeId})`}
-            strokeWidth="1.2"
-            strokeLinecap="round"
-          />
+          {/* 2. Middle floating gold parallelogram with 45-degree cuts */}
+          <path d="M23 35 L46 35 L56 46 L33 46 Z" fill={`url(#${goldId})`} />
 
-          {/* Split horizontal crossbar / notch */}
-          <rect
-            x="22"
-            y="29.6"
-            width="11"
-            height="6"
-            rx="2"
-            fill={`url(#${goldId})`}
-          />
-          <rect
-            x="39.2"
-            y="29.6"
-            width="9.6"
-            height="6"
-            rx="2"
-            fill={`url(#${goldId})`}
-          />
-
-          {/* Sharp upward-right purple arrow cutting through the form */}
-          <g clipPath={`url(#${clipId})`}>
-            <path
-              d="M26.12 47.12 L43.12 30.12 L45.6 32.6 L46.66 22.34 L36.4 23.4 L38.88 25.88 L21.88 42.88 Z"
-              fill={`url(#${purpleId})`}
-            />
-            <path
-              d="M21.88 42.88 L36.4 23.4"
-              stroke="#E9D5FF"
-              strokeOpacity="0.5"
-              strokeWidth="1"
-              strokeLinecap="round"
-            />
-          </g>
+          {/* 3. Bottom-left upward diagonal purple slash */}
+          <path d="M23 82 L44 51 L51 57 L36 82 Z" fill={`url(#${purpleId})`} />
         </g>
       </svg>
 
-      {showWordmark && (
+      {showName && (
         <span className="devlift-logo__wordmark">
           <span className="devlift-logo__name">
             <span className="devlift-logo__dev">DEV</span>

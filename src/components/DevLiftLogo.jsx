@@ -97,7 +97,8 @@ export default function DevLiftLogo({
         <span className="devlift-logo__wordmark">
           <span className="devlift-logo__name">
             <span className="devlift-logo__dev">DEV</span>
-            <span className="devlift-logo__lift">LIFT</span>
+            <span className="devlift-logo__lift">LI</span>
+            <span className="devlift-logo__ft">FT</span>
           </span>
           {showTagline && (
             <span className="devlift-logo__tagline">ELEVATE. BUILD. SCALE.</span>

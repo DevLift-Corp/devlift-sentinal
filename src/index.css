@@ -360,6 +360,10 @@ ul {
   -webkit-text-fill-color: transparent;
 }
 
+.devlift-logo__ft {
+  color: #f8fafc;
+}
+
 .devlift-logo__tagline {
   font-family: var(--font-mono);
   font-size: 8px;
@@ -1362,6 +1366,10 @@ ul {
 
 .contact-form__submit {
   width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
   padding: 16px;
   font-family: var(--font-body);
   font-size: 16px;
@@ -2218,6 +2226,60 @@ ul {
 .contact-form__copy:hover {
   background: rgba(245, 196, 81, 0.22);
   border-color: rgba(245, 196, 81, 0.7);
+}
+
+.contact-form__submit:disabled {
+  cursor: not-allowed;
+  opacity: 0.75;
+  transform: none;
+  box-shadow: none;
+}
+
+.contact-form__submit:disabled::before {
+  display: none;
+}
+
+.contact-form__spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation: contact-spin 0.7s linear infinite;
+}
+
+@keyframes contact-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.contact-form__status {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.contact-form__status--success {
+  color: #6ee7b7;
+  background: rgba(52, 211, 153, 0.1);
+  border-color: rgba(52, 211, 153, 0.35);
+}
+
+.contact-form__status--error {
+  color: #fca5a5;
+  background: rgba(248, 113, 113, 0.1);
+  border-color: rgba(248, 113, 113, 0.35);
+}
+
+.contact-form__status a {
+  color: var(--color-gold);
+  text-decoration: underline;
 }
 
 /* =============================================
